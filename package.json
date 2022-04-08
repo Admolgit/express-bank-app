@@ -3,11 +3,11 @@
   "version": "0.0.0",
   "private": true,
   "scripts": {
-    "dev": "yarn tsc && node ./dist/src/app.js",
+    "dev": "node init && yarn tsc && node ./dist/src/app.js",
     "type": "module",
-    "start": "node ./bin/www",
+    "start": "node init && node ./bin/www",
     "test": "jest",
-    "build": "yarn tsc"
+    "build": "node init && yarn tsc"
   },
   "dependencies": {
     "cookie-parser": "~1.4.4",
